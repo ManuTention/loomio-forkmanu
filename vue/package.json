@@ -53,7 +53,7 @@
     "@tiptap/suggestion": "^2.23.1",
     "@tiptap/vue-3": "^2.23.1",
     "activestorage": "^5.2.8",
-    "chart.js": "^3.9.1",
+    "chart.js": "^4.5.1",
     "date-fns": "2.30.0",
     "date-fns-tz": "2.0.1",
     "deepmerge": "^4.3.1",
